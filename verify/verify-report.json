@@ -1,0 +1,222 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "상세 페이지 수 = 원천 항목",
+      "ok": true,
+      "detail": "4672/4672"
+    },
+    {
+      "name": "시·도 페이지 16",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "시·군·구 페이지 204",
+      "ok": true,
+      "detail": "204"
+    },
+    {
+      "name": "전국 테마 페이지 9",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "고정 페이지 존재",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "시군구×테마 페이지 존재",
+      "ok": true,
+      "detail": "1535개"
+    },
+    {
+      "name": "부가 파일 assets/style.css",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "부가 파일 assets/app.js",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "부가 파일 data/search-index.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "부가 파일 sitemap.xml",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "부가 파일 robots.txt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "부가 파일 ads.txt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "부가 파일 .nojekyll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모든 페이지 title·description·viewport·lang",
+      "ok": true,
+      "detail": "문제 0: []"
+    },
+    {
+      "name": "모든 페이지 canonical = 사이트 URL",
+      "ok": true,
+      "detail": "문제 0"
+    },
+    {
+      "name": "중복 title 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "description 200자 이하",
+      "ok": true,
+      "detail": "0개"
+    },
+    {
+      "name": "내부 링크·자산 깨짐 0",
+      "ok": true,
+      "detail": "검사 237,229 · 깨짐 0: []"
+    },
+    {
+      "name": "외부 링크 허용 도메인만",
+      "ok": true,
+      "detail": "0: []"
+    },
+    {
+      "name": "tel: 링크 0 (전화번호 미제공)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "모든 페이지 면책 문구 포함",
+      "ok": true,
+      "detail": "누락 0: []"
+    },
+    {
+      "name": "모든 페이지 하단 '경기도 용인시 처인구' 표기",
+      "ok": true,
+      "detail": "누락 0"
+    },
+    {
+      "name": "민감정보 0건",
+      "ok": true,
+      "detail": "0: []"
+    },
+    {
+      "name": "활성 애드센스 스크립트 0",
+      "ok": true,
+      "detail": "script 0 · ins 0"
+    },
+    {
+      "name": "모든 페이지 게시자 ID 주석",
+      "ok": true,
+      "detail": "6442/6442"
+    },
+    {
+      "name": "핵심 페이지 모두 광고 슬롯 주석",
+      "ok": true,
+      "detail": "누락 0 · 주석 4902"
+    },
+    {
+      "name": "ads.txt 형식",
+      "ok": true,
+      "detail": "google.com, pub-8891008381559704, DIRECT, f08c47fec0942fa0"
+    },
+    {
+      "name": "sitemap URL = 전체 페이지 - 404",
+      "ok": true,
+      "detail": "sitemap 6,441 / html 6,442"
+    },
+    {
+      "name": "robots.txt Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD 파싱 성공",
+      "ok": true,
+      "detail": "11,341개 · 실패 0"
+    },
+    {
+      "name": "검색 색인 건수 = 원천 항목",
+      "ok": true,
+      "detail": "4,672/4,672"
+    },
+    {
+      "name": "색인 항목 형식",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 표본 7곳 검사",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "테마 페이지 건수 일치 (9종)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "시군구 페이지 카드 수 = 원천 건수 (표본 40)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "전체 시군구 페이지 카드 합 = 원천 항목",
+      "ok": true,
+      "detail": "4672/4672"
+    },
+    {
+      "name": "모든 시군구 페이지 필터 UI",
+      "ok": true,
+      "detail": "누락 0"
+    },
+    {
+      "name": "부대시설 체크박스 11개",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "name": "모든 상세 페이지 즐겨찾기 버튼",
+      "ok": true,
+      "detail": "누락 0"
+    },
+    {
+      "name": "404 noindex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 페이지 임의 요금 표기 0 (표본 500)",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "stats": {
+    "html_pages": 6442,
+    "camp_pages": 4672,
+    "sido_pages": 16,
+    "sigungu_pages": 204,
+    "sigungu_theme_pages": 1535,
+    "theme_pages": 9,
+    "sitemap_urls": 6441,
+    "internal_links_checked": 237229,
+    "jsonld_blocks": 11341,
+    "dist_size_mb": 111.6
+  }
+}

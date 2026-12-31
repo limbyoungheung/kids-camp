@@ -1,0 +1,408 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "홈 제목",
+      "ok": true,
+      "detail": "아이랑캠프 — 아이랑 가기 좋은 캠핑장 찾기"
+    },
+    {
+      "name": "홈 데스크톱(1280) 가로 넘침 없음",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "홈 통계 6칸",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "홈 조건별 카드 9개",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "홈 시·도 타일 16개",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "홈 활성 애드센스 요소 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "홈 모바일(390) 가로 넘침 없음",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "홈 검색 결과(가평 물놀이장)",
+      "ok": true,
+      "detail": "40건 · 검색 결과 40곳 이상 (상위 40곳 표시)"
+    },
+    {
+      "name": "홈 검색 결과 없음 안내",
+      "ok": true,
+      "detail": "검색 결과가 없습니다. 캠핑장 이름이나 지역명(예: 가평, 태안, 글램핑), 시설명(물놀이장, 놀이터)으로 검색해 보세요."
+    },
+    {
+      "name": "홈 검색 결과 링크 형식",
+      "ok": true,
+      "detail": "./camp/gangdong-gu-gangdonggeurinwei-gajokkaempingjan-f43933.html"
+    },
+    {
+      "name": "헤더 검색 → 홈 검색 이동",
+      "ok": true,
+      "detail": "index.html?q=%EC%A0%9C%EC%A3%BC%20%EA%B8%80%EB%9E%A8%ED%95%91 · 17건"
+    },
+    {
+      "name": "홈 즐겨찾기 빈 안내",
+      "ok": true,
+      "detail": "아직 즐겨찾기한 캠핑장이 없습니다. 캠핑장 카드나 상세 페이지의 ☆ 즐겨"
+    },
+    {
+      "name": "지역 인덱스 시·도 16개",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "시도(경기도) 페이지 제목",
+      "ok": true,
+      "detail": "경기도 캠핑장·야영장 1,151곳"
+    },
+    {
+      "name": "시도 시군구 타일 30개",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "가평군 카드 수 = 원천 건수",
+      "ok": true,
+      "detail": "318/318"
+    },
+    {
+      "name": "시군구 모바일(390) 가로 넘침 없음",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "필터: 글램핑",
+      "ok": true,
+      "detail": "113/113"
+    },
+    {
+      "name": "필터 초기화 → 전체",
+      "ok": true,
+      "detail": "318/318"
+    },
+    {
+      "name": "필터: 반려동물 가능",
+      "ok": true,
+      "detail": "119/119"
+    },
+    {
+      "name": "필터: 주변시설(계곡 물놀이)",
+      "ok": true,
+      "detail": "161/161"
+    },
+    {
+      "name": "필터: 부대시설 놀이터",
+      "ok": true,
+      "detail": "80/80"
+    },
+    {
+      "name": "필터: 놀이터+물놀이장",
+      "ok": true,
+      "detail": "59/59"
+    },
+    {
+      "name": "필터 상태 문구",
+      "ok": true,
+      "detail": "전체 318곳 중 59곳 표시"
+    },
+    {
+      "name": "필터 초기화(체크박스 포함)",
+      "ok": true,
+      "detail": "318/318"
+    },
+    {
+      "name": "필터: 키워드 '물놀이'",
+      "ok": true,
+      "detail": "216/216"
+    },
+    {
+      "name": "필터: 결과 없음 안내",
+      "ok": true,
+      "detail": "전체 318곳 중 0곳 표시"
+    },
+    {
+      "name": "즐겨찾기 추가 → pressed",
+      "ok": true,
+      "detail": "★ 즐겨찾기됨"
+    },
+    {
+      "name": "새로고침 후 즐겨찾기 유지(localStorage)",
+      "ok": true,
+      "detail": "★ 즐겨찾기됨"
+    },
+    {
+      "name": "localStorage 저장 확인",
+      "ok": true,
+      "detail": "{\"gapyeong-gun-jugudeultaek-gyeoulsut-jijeom-6e358f\":{\"n\":\"(주)구들택 겨울숲 지점\",\"u\":\"../../../camp/gapyeong-gun-jugudeultaek-g"
+    },
+    {
+      "name": "홈 즐겨찾기 목록 반영",
+      "ok": true,
+      "detail": "(주)구들택 겨울숲 지점"
+    },
+    {
+      "name": "홈 즐겨찾기 링크 형식",
+      "ok": true,
+      "detail": "./camp/gapyeong-gun-jugudeultaek-gyeoulsut-jijeom-6e358f.html"
+    },
+    {
+      "name": "홈 즐겨찾기 링크 이동",
+      "ok": true,
+      "detail": "(주)구들택 겨울숲 지점"
+    },
+    {
+      "name": "즐겨찾기 해제 → pressed false",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "상세 제목",
+      "ok": true,
+      "detail": "더무빙카라반"
+    },
+    {
+      "name": "상세 카카오맵 링크",
+      "ok": true,
+      "detail": "https://map.kakao.com/link/search/%EB%8D%94%EB%AC%B4%EB%B9%99%EC%B9%B4"
+    },
+    {
+      "name": "상세 네이버지도 링크",
+      "ok": true,
+      "detail": "https://map.naver.com/p/search/%EB%8D%94%EB%AC%B4%EB%B9%99%EC%B9%B4%EB"
+    },
+    {
+      "name": "상세 면책 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 요금·예약 미제공 안내",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 데이터 출처 링크",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 JSON-LD Campground",
+      "ok": true,
+      "detail": "{'n': 2, 'camp': True, 'name': '더무빙카라반'}"
+    },
+    {
+      "name": "상세 즐겨찾기 버튼",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 활성 애드센스 요소 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "상세 가로 넘침 없음 (360px)",
+      "ok": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "상세 가로 넘침 없음 (390px)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "상세 가로 넘침 없음 (768px)",
+      "ok": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "상세 가로 넘침 없음 (1280px)",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "부대시설 미기재 상세 안내",
+      "ok": true,
+      "detail": "관악산 계곡 캠핑장"
+    },
+    {
+      "name": "주소 미등재 상세 안내",
+      "ok": true,
+      "detail": "자월도 달빛바람 천문공원 야영장"
+    },
+    {
+      "name": "테마(물놀이장) 건수",
+      "ok": true,
+      "detail": "1,909 전체 16 시·도 162 시·군·구"
+    },
+    {
+      "name": "테마 시군구 타일 존재",
+      "ok": true,
+      "detail": "162"
+    },
+    {
+      "name": "시군구×테마 페이지 로드",
+      "ok": true,
+      "detail": "../../region/gyeonggi/gapyeong-gun/water/index.html · 145개"
+    },
+    {
+      "name": "시군구×테마 가로 넘침 없음 (360px)",
+      "ok": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "시군구×테마 가로 넘침 없음 (390px)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "시군구×테마 가로 넘침 없음 (768px)",
+      "ok": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "시군구×테마 가로 넘침 없음 (1280px)",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "페이지 about.html",
+      "ok": true,
+      "detail": "아이랑캠프 소개"
+    },
+    {
+      "name": "페이지 terms.html",
+      "ok": true,
+      "detail": "이용약관"
+    },
+    {
+      "name": "페이지 privacy.html",
+      "ok": true,
+      "detail": "개인정보처리방침"
+    },
+    {
+      "name": "페이지 404.html",
+      "ok": true,
+      "detail": "페이지를 찾을 수 없습니다"
+    },
+    {
+      "name": "404 noindex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "넘침 없음 index.html (360px)",
+      "ok": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "넘침 없음 index.html (390px)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "넘침 없음 index.html (768px)",
+      "ok": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "넘침 없음 index.html (1280px)",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "넘침 없음 region/gyeonggi/gapyeong-gun/index.html (360px)",
+      "ok": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "넘침 없음 region/gyeonggi/gapyeong-gun/index.html (390px)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "넘침 없음 region/gyeonggi/gapyeong-gun/index.html (768px)",
+      "ok": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "넘침 없음 region/gyeonggi/gapyeong-gun/index.html (1280px)",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "넘침 없음 region/index.html (360px)",
+      "ok": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "넘침 없음 region/index.html (390px)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "넘침 없음 region/index.html (768px)",
+      "ok": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "넘침 없음 region/index.html (1280px)",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "넘침 없음 theme/glamping/index.html (360px)",
+      "ok": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "넘침 없음 theme/glamping/index.html (390px)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "넘침 없음 theme/glamping/index.html (768px)",
+      "ok": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "넘침 없음 theme/glamping/index.html (1280px)",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "콘솔 오류 0",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "console_errors": [],
+  "screenshots": [
+    "verify/screenshots/01_home_desktop_1280.png",
+    "kids-camp-desktop.png",
+    "verify/screenshots/02_home_mobile_390.png",
+    "kids-camp-mobile.png",
+    "verify/screenshots/03_home_search_mobile_390.png",
+    "verify/screenshots/04_sigungu_mobile_390.png",
+    "verify/screenshots/05_sigungu_filtered_mobile_390.png",
+    "verify/screenshots/06_home_fav_mobile_390.png",
+    "verify/screenshots/07_detail_mobile_390.png",
+    "verify/screenshots/08_detail_desktop_1280.png"
+  ]
+}

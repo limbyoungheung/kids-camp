@@ -1,0 +1,99 @@
+# 아이랑캠프 (kids-camp) — 매일 04:00 KST 공공데이터 수집 → 정적 사이트 재빌드 → GitHub Pages 자동 배포
+#
+# ▶ 설치 위치: 저장소의  .github/workflows/daily.yml  (이 파일을 그대로 복사)
+#   mkdir -p .github/workflows && cp github_actions_daily.yml .github/workflows/daily.yml
+#
+# ▶ 저장소 설정(1회)
+#   1) Settings → Pages → Build and deployment → Source:  GitHub Actions
+#   2) Settings → Actions → General → Workflow permissions: Read and write permissions (데이터 커밋용)
+#   3) (선택) Settings → Secrets and variables → Actions → Variables → New repository variable
+#        Name: SITE_URL   Value: https://limbyoungheung.github.io/kids-camp/   (비워도 기본값 동작)
+#
+# ▶ 동작
+#   · 원천: 공공데이터포털 파일데이터 「한국관광공사 전국 야영장 등록 현황」(15037499, 반기 갱신) — 인증키·로그인 불필요
+#     · 데이터포털 페이지에서 최신 첨부파일 ID 를 자동 탐색(selectFileDataDownload.do) → CSV 다운로드 → 정규화
+#   · cron "0 19 * * *" = 19:00 UTC = 다음 날 04:00 KST (매일)
+#   · 수집(1단계)이 실패하면 경고만 남기고 저장소에 커밋된 data/items.json 으로 빌드·배포를 계속함 (continue-on-error)
+#   · 수동 실행: Actions 탭 → "아이랑캠프 일일 갱신·배포" → Run workflow
+
+name: 아이랑캠프 일일 갱신·배포 (매일 04:00 KST)
+
+on:
+  schedule:
+    - cron: "0 19 * * *"   # 19:00 UTC = 04:00 KST (다음 날)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # data/items.json 갱신 커밋용
+  pages: write             # GitHub Pages 배포용
+  id-token: write          # deploy-pages OIDC
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 0) 체크아웃
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 0) Python 3.12 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 1) 공공데이터 수집·정규화 → data/items.json
+        id: fetch
+        continue-on-error: true
+        run: python fetch_data.py
+
+      - name: 1b) 수집 실패 진단 로그 (참고)
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::warning::공공데이터 수집 실패 — 저장소에 커밋된 data/items.json 으로 빌드·배포를 계속합니다."
+          curl -sS -m 25 -o /dev/null -w "data.go.kr http=%{http_code} ip=%{remote_ip} t=%{time_total}s\n" "https://www.data.go.kr/data/15037499/fileData.do" || true
+
+      - name: 2) 정적 SEO 사이트 빌드 → dist/
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          if [ -n "$SITE_URL" ]; then
+            python build_site.py --site-url "$SITE_URL"
+          else
+            python build_site.py
+          fi
+
+      - name: 3) 산출물 검증 (인벤토리·깨진 링크 0·민감정보 0·면책 문구 등)
+        run: python verify_site.py
+
+      - name: 4) 데이터 변경 시 봇 커밋
+        run: |
+          git config user.name "kids-camp-bot"
+          git config user.email "kids-camp-bot@users.noreply.github.com"
+          git add data/items.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: 전국 야영장 등록 현황 갱신 $(TZ=Asia/Seoul date +%F)"
+            git push
+          else
+            echo "데이터 변경 없음"
+          fi
+
+      - name: 5) Pages 아티팩트 업로드
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages 배포
+        id: deployment
+        uses: actions/deploy-pages@v4
