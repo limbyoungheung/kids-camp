@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아이랑캠프 — 아이랑 가기 좋은 캠핑장 찾기</title>
+<meta name="description" content="전국 등록 야영장·캠핑장 4,672곳을 지역·캠핑 유형(오토캠핑·글램핑·카라반·일반)·아이 동반 편의시설(물놀이장·놀이터·온수·전기·와이파이·반려동물)로 찾아보세요.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://limbyoungheung.github.io/kids-camp/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="아이랑캠프">
+<meta property="og:title" content="아이랑캠프 — 아이랑 가기 좋은 캠핑장 찾기">
+<meta property="og:description" content="전국 등록 야영장·캠핑장 4,672곳을 지역·캠핑 유형(오토캠핑·글램핑·카라반·일반)·아이 동반 편의시설(물놀이장·놀이터·온수·전기·와이파이·반려동물)로 찾아보세요.">
+<meta property="og:url" content="https://limbyoungheung.github.io/kids-camp/index.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1d6f42">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d6f42'/%3E%3Cpath d='M32 12 14 48h11l7-16 7 16h11z' fill='%23fff'/%3E%3Cpath d='M32 34l-5 14h10z' fill='%23d9731a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/style.css">
+<!-- ============================================================
+ [애드센스 승인 후 활성화] 게시자 ID: ca-pub-8891008381559704
+ 사이트 승인 후 아래 주석을 해제하면 애드센스 스크립트가 로드됩니다.
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8891008381559704" crossorigin="anonymous"></script>
+ ============================================================ -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"아이랑캠프","url":"https://limbyoungheung.github.io/kids-camp/","inLanguage":"ko","description":"전국 등록 야영장·캠핑장 4,672곳을 지역·캠핑 유형(오토캠핑·글램핑·카라반·일반)·아이 동반 편의시설(물놀이장·놀이터·온수·전기·와이파이·반려동물)로 찾아보세요.","potentialAction":{"@type":"SearchAction","target":"https://limbyoungheung.github.io/kids-camp/index.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"아이랑캠프 — 아이랑 가기 좋은 캠핑장 찾기","url":"https://limbyoungheung.github.io/kids-camp/index.html","isPartOf":{"@type":"WebSite","name":"아이랑캠프","url":"https://limbyoungheung.github.io/kids-camp/"}}</script>
+</head>
+<body data-root="./">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">⛺</span>아이랑캠프</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="./region/index.html">지역별</a>
+      <a href="./theme/water/index.html">물놀이</a>
+      <a href="./theme/playground/index.html">놀이터</a>
+      <a href="./theme/glamping/index.html">글램핑</a>
+      <a href="./theme/pet/index.html">반려동물</a>
+      <a href="./about.html">소개</a>
+    </nav>
+    <form class="header-search" data-search-form role="search" action="./index.html" method="get">
+      <input type="search" name="q" placeholder="캠핑장·지역·시설 검색" aria-label="캠핑장 검색">
+      <button type="submit">검색</button>
+    </form>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+
+<section class="hero">
+  <h1>아이랑 가기 좋은 캠핑장, 데이터로 찾기</h1>
+  <p>공공데이터에 등록된 전국 야영장·캠핑장 4,672곳을 지역·유형·아이 동반 시설(물놀이장·놀이터·온수·전기 등)로 골라보세요.</p>
+  <div class="chips hero-chips"><span class="chip">물놀이장 1,909곳</span><span class="chip">놀이터 1,503곳</span><span class="chip">반려동물 가능 1,644곳</span><span class="chip">글램핑 931곳</span></div>
+</section>
+
+<section class="search-box" aria-label="캠핑장 검색">
+  <input id="home-search" type="search" placeholder="캠핑장 이름·지역·시설 검색 (예: 가평 물놀이장)" aria-label="캠핑장 검색" autocomplete="off">
+  <p class="filter-status" id="home-search-status" aria-live="polite"></p>
+  <ul class="search-results" id="home-results"></ul>
+</section>
+
+<!-- [애드센스 광고 슬롯: 홈 상단 배너] 승인 후 이 주석을 해제하고 data-ad-slot에 광고 단위 ID를 넣으세요.
+ <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+ <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->
+
+<div class="stats" aria-label="전국 야영장 통계"><div class="stat"><div class="num">4,672</div><div class="lbl">등록 야영장</div></div><div class="stat"><div class="num">16</div><div class="lbl">시·도</div></div><div class="stat"><div class="num">204</div><div class="lbl">시·군·구</div></div><div class="stat"><div class="num">1,909</div><div class="lbl">물놀이장 보유</div></div><div class="stat"><div class="num">1,503</div><div class="lbl">놀이터 보유</div></div><div class="stat"><div class="num">1,644</div><div class="lbl">반려동물 가능</div></div></div>
+
+<h2 class="section-title">아이랑 가기 좋은 조건으로 찾기</h2>
+<div class="topic-grid"><a class="topic-card" href="theme/water/index.html"><span class="tc-ico" aria-hidden="true">💦</span><strong>물놀이장 있는 곳</strong><span>1,909곳</span></a><a class="topic-card" href="theme/playground/index.html"><span class="tc-ico" aria-hidden="true">🛝</span><strong>놀이터 있는 곳</strong><span>1,503곳</span></a><a class="topic-card" href="theme/glamping/index.html"><span class="tc-ico" aria-hidden="true">⛺</span><strong>글램핑</strong><span>931곳</span></a><a class="topic-card" href="theme/caravan/index.html"><span class="tc-ico" aria-hidden="true">🚐</span><strong>카라반</strong><span>778곳</span></a><a class="topic-card" href="theme/auto/index.html"><span class="tc-ico" aria-hidden="true">🚗</span><strong>오토캠핑</strong><span>1,257곳</span></a><a class="topic-card" href="theme/pet/index.html"><span class="tc-ico" aria-hidden="true">🐶</span><strong>반려동물 동반</strong><span>1,644곳</span></a><a class="topic-card" href="theme/electric/index.html"><span class="tc-ico" aria-hidden="true">🔌</span><strong>전기 시설</strong><span>3,307곳</span></a><a class="topic-card" href="theme/wifi/index.html"><span class="tc-ico" aria-hidden="true">📶</span><strong>와이파이</strong><span>2,372곳</span></a><a class="topic-card" href="theme/hotwater/index.html"><span class="tc-ico" aria-hidden="true">🚿</span><strong>온수</strong><span>3,020곳</span></a></div>
+
+<section class="card" id="fav-box">
+  <h2 class="section-title" style="margin-top:0">내 즐겨찾기 <span class="muted small" id="fav-count"></span></h2>
+  <div id="fav-list"></div>
+  <p class="small muted" style="margin-bottom:0">즐겨찾기는 이 브라우저(localStorage)에만 저장되며 서버로 전송되지 않습니다.</p>
+</section>
+
+<h2 class="section-title">시·도별로 찾기</h2>
+<div class="grid grid-sido"><a class="tile" href="region/seoul/index.html"><div class="t-name">서울특별시</div><div class="t-meta">19곳 · 13개 시군구</div><div class="t-bar"><i style="width:4%"></i></div></a><a class="tile" href="region/busan/index.html"><div class="t-name">부산광역시</div><div class="t-meta">13곳 · 6개 시군구</div><div class="t-bar"><i style="width:4%"></i></div></a><a class="tile" href="region/daegu/index.html"><div class="t-name">대구광역시</div><div class="t-meta">50곳 · 6개 시군구</div><div class="t-bar"><i style="width:4%"></i></div></a><a class="tile" href="region/incheon/index.html"><div class="t-name">인천광역시</div><div class="t-meta">135곳 · 7개 시군구</div><div class="t-bar"><i style="width:12%"></i></div></a><a class="tile" href="region/daejeon/index.html"><div class="t-name">대전광역시</div><div class="t-meta">21곳 · 5개 시군구</div><div class="t-bar"><i style="width:4%"></i></div></a><a class="tile" href="region/ulsan/index.html"><div class="t-name">울산광역시</div><div class="t-meta">41곳 · 4개 시군구</div><div class="t-bar"><i style="width:4%"></i></div></a><a class="tile" href="region/sejong/index.html"><div class="t-name">세종특별자치시</div><div class="t-meta">8곳 · 6개 시군구</div><div class="t-bar"><i style="width:4%"></i></div></a><a class="tile" href="region/gyeonggi/index.html"><div class="t-name">경기도</div><div class="t-meta">1,151곳 · 30개 시군구</div><div class="t-bar"><i style="width:100%"></i></div></a><a class="tile" href="region/gangwon/index.html"><div class="t-name">강원특별자치도</div><div class="t-meta">887곳 · 18개 시군구</div><div class="t-bar"><i style="width:77%"></i></div></a><a class="tile" href="region/chungbuk/index.html"><div class="t-name">충청북도</div><div class="t-meta">345곳 · 11개 시군구</div><div class="t-bar"><i style="width:30%"></i></div></a><a class="tile" href="region/chungnam/index.html"><div class="t-name">충청남도</div><div class="t-meta">421곳 · 15개 시군구</div><div class="t-bar"><i style="width:37%"></i></div></a><a class="tile" href="region/jeonbuk/index.html"><div class="t-name">전북특별자치도</div><div class="t-meta">186곳 · 14개 시군구</div><div class="t-bar"><i style="width:16%"></i></div></a><a class="tile" href="region/jeonnam-gwangju/index.html"><div class="t-name">전남광주통합특별시</div><div class="t-meta">282곳 · 27개 시군구</div><div class="t-bar"><i style="width:25%"></i></div></a><a class="tile" href="region/gyeongbuk/index.html"><div class="t-name">경상북도</div><div class="t-meta">556곳 · 22개 시군구</div><div class="t-bar"><i style="width:48%"></i></div></a><a class="tile" href="region/gyeongnam/index.html"><div class="t-name">경상남도</div><div class="t-meta">485곳 · 18개 시군구</div><div class="t-bar"><i style="width:42%"></i></div></a><a class="tile" href="region/jeju/index.html"><div class="t-name">제주특별자치도</div><div class="t-meta">72곳 · 2개 시군구</div><div class="t-bar"><i style="width:6%"></i></div></a></div>
+
+<section class="card">
+  <h2 class="section-title" style="margin-top:0">이용 전 꼭 확인하세요</h2>
+  <div class="notice"><strong>데이터 안내</strong> — 수록된 정보는 한국관광공사 「전국 야영장 등록 현황」(공공데이터포털) 파일데이터를 그대로 정리한 것입니다. 운영 여부·요금·예약 가능 여부는 변동될 수 있으니 방문 전 공식 홈페이지나 전화로 확인하세요.</div>
+  <ul class="link-list" style="margin-top:8px">
+    <li><strong>요금·예약 정보가 없나요?</strong><span class="l-meta">원천 데이터에 요금·예약·운영시간·전화번호·공식 홈페이지 항목이 없어 제공하지 않습니다. 각 캠핑장 공식 채널에서 확인하세요.</span></li>
+    <li><strong>부대시설이 비어 있는 곳이 있나요?</strong><span class="l-meta">원천 데이터에 부대시설이 등재되지 않은 야영장 1,177곳은 시설 정보를 비워 두었습니다(없음이 아니라 미기재).</span></li>
+    <li><strong>지도 위치는 어떻게 보나요?</strong><span class="l-meta">각 캠핑장 상세 페이지의 카카오맵·네이버지도 버튼으로 주소·이름을 검색해 위치를 확인할 수 있습니다.</span></li>
+  </ul>
+</section>
+
+<!-- [애드센스 광고 슬롯: 홈 하단 배너] 승인 후 이 주석을 해제하고 data-ad-slot에 광고 단위 ID를 넣으세요.
+ <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+ <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="f-links">
+      <a href="./index.html">홈</a>
+      <a href="./region/index.html">지역별</a>
+      <a href="./theme/water/index.html">물놀이장</a>
+      <a href="./theme/playground/index.html">놀이터</a>
+      <a href="./theme/glamping/index.html">글램핑</a>
+      <a href="./theme/caravan/index.html">카라반</a>
+      <a href="./theme/pet/index.html">반려동물</a>
+      <a href="./about.html">소개</a>
+      <a href="./terms.html">이용약관</a>
+      <a href="./privacy.html">개인정보처리방침</a>
+    </div>
+    <p>데이터 출처: 공공데이터포털 「한국관광공사 전국 야영장 등록 현황」(한국관광공사 제공). 운영 여부·요금·예약 가능 여부는 변동될 수 있으니 방문 전 공식 홈페이지나 전화로 확인하세요.</p>
+    <p class="f-biz">아이랑캠프는 공공데이터를 자동으로 정리해 제공하는 정보 서비스입니다. · 운영: 비에이치(BH) · 사업자등록번호: 120-43-01203 · 소재지: 경기도 용인시 처인구 · 문의: lbhab123@gmail.com</p>
+  </div>
+</footer>
+<script src="./assets/app.js" defer></script>
+</body>
+</html>
