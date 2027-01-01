@@ -3,8 +3,9 @@
 > 파이프라인 #32 · **공공데이터 생활정보 웹** · 2026-12-31 (KST)
 > 원천: 공공데이터포털 파일데이터 **한국관광공사 전국 야영장 등록 현황(15037499, 2026-09-23 반영본)** · 초기·유지 비용 **0원** · 로그인·인증키 불필요
 > 파킹노트(`parking-note`)·오늘진료(`today-care`)와 **별도 폴더·별도 사이트** — 두 사이트 파일 무변경(중복 0건)
-> **현재 상태: 로컬 빌드·검증 완료** — 로컬 경로 `work/biz-automation/32-kids-camp/dist/` (HTML 6,442개)
-> **배포 보류 사유**: 이 작업 환경의 GitHub 앱 권한으로는 **새 저장소 생성이 불가** (`Resource not accessible by integration`, `POST /user/repos` 403). 아래 "배포 절차"대로 저장소 `kids-camp`만 만들면 바로 올라가도록 준비되어 있음.
+> **현재 상태: 라이브 배포 완료 (2027-01-01)** — 🌐 **https://limbyoungheung.github.io/kids-camp/** (HTML 6,442개 · HTTP 200 확인)
+> **배포 방식**: 공개 저장소 [limbyoungheung/kids-camp](https://github.com/limbyoungheung/kids-camp) · `main` = 원천 소스, **`gh-pages` = 빌드된 정적 사이트(dist/.nojekyll 포함)** → Settings → Pages → Deploy from a branch(`gh-pages` / root)
+> **자동 갱신 상태**: GitHub 앱 권한에 `workflows` 쓰기 권한이 없어 `.github/workflows/daily.yml` 은 아직 저장소에 올리지 못함(로컬 초안 `github_actions_daily.yml` 그대로 보관). GitHub 웹에서 이 파일을 `.github/workflows/daily.yml` 로 추가하고 Pages Source를 **GitHub Actions** 로 바꾸면 매일 04:00 KST 자동 갱신이 켜짐(오늘진료와 동일).
 
 ![홈 모바일](../../../downloads/kids-camp-mobile.png)
 ![홈 데스크톱](../../../downloads/kids-camp-desktop.png)
